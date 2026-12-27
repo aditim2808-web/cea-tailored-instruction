@@ -3,10 +3,9 @@
 # Tailored Instruction Programmes
 # India and Kenya: J-PAL Evaluated Programmes
 # ============================================
-# Run from the repository root. Results are saved in outputs/.
+# Run from the repository root. Results are saved in .
 
 library(tidyverse)
-dir.create("outputs", showWarnings = FALSE)
 
 # ============================================
 # 1. INPUTS
@@ -56,7 +55,7 @@ results_out <- results %>%
             cost_usd_per_child = round2(cost_per_child_usd),
             cost_per_0.1sd = round2(ratio))
 print(results_out, width = Inf)
-write_csv(results_out, "outputs/cea_results.csv")
+write_csv(results_out, "cea_results.csv")
 
 # ============================================
 # 3. SENSITIVITY ANALYSIS
@@ -69,7 +68,7 @@ sensitivity <- results %>%
 sensitivity %>%
   pivot_longer(c(Baseline, Pessimistic), names_to = "case", values_to = "value") %>%
   transmute(programme, scenario, case, cost_per_0.1sd_adjusted = round2(value)) %>%
-  write_csv("outputs/cea_sensitivity.csv")
+  write_csv("cea_sensitivity.csv")
 
 # Check: Balsakhi with the original study's cost ($2.25 per child per year)
 balsakhi_alt <- 2.25 / (0.28 / 0.1)
@@ -110,7 +109,7 @@ p1 <- ggplot(chart_data, aes(ratio, label)) +
   labs(title = "Tracking in Kenya cost the least per unit of learning",
        subtitle = "Cost per 0.1 SD of learning gain (US dollars, log scale). Lower is better.",
        x = "Cost per 0.1 SD", y = NULL, caption = src) + base_theme
-ggsave("outputs/cea_plot.png", p1, width = 10, height = 5.6, dpi = 200)
+ggsave("cea_plot.png", p1, width = 10, height = 5.6, dpi = 200)
 
 long <- chart_data %>%
   pivot_longer(c(Baseline, Pessimistic), names_to = "case", values_to = "value")
@@ -123,4 +122,4 @@ p2 <- ggplot(chart_data, aes(y = label)) +
   labs(title = "The order of the three programmes holds under pessimistic assumptions",
        subtitle = "Cost per 0.1 SD (US dollars, log scale). Pessimistic: costs 20% higher, effects 20% lower.",
        x = "Cost per 0.1 SD", y = NULL, caption = src) + base_theme
-ggsave("outputs/sensitivity_plot.png", p2, width = 10, height = 6, dpi = 200)
+ggsave("sensitivity_plot.png", p2, width = 10, height = 6, dpi = 200)

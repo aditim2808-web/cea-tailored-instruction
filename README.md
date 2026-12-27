@@ -16,7 +16,7 @@ Which programme gives the most learning per dollar, and is it the one with the l
 | TaRL: Andhra Pradesh cost, no extra school hour | 0.15 SD (Hindi only) | $17.01 (₹1,108) | **$11.34** |
 | TaRL: Andhra Pradesh cost, with extra school hour | 0.15 SD (Hindi only) | $35.26 (₹2,296) | **$23.51** |
 
-![Cost per 0.1 SD by programme](outputs/cea_plot.png)
+![Cost per 0.1 SD by programme](cea_plot.png)
 
 - Balsakhi has the largest effect but is not the most cost-effective. Tracking in Kenya is about 11 times cheaper per unit of learning.
 - TaRL is the most expensive of the three in each scenario tested. It would need to cost less than about $4.89 per child to do better than Balsakhi. J-PAL says TaRL "often" costs less than $10, so this is possible.
@@ -32,7 +32,7 @@ Which programme gives the most learning per dollar, and is it the one with the l
 
 With costs 20% higher and effects 20% lower for every programme, the order does not change: Kenya $0.44, Balsakhi $4.89, TaRL $10.00 to $35.26.
 
-![Baseline and pessimistic cases](outputs/sensitivity_plot.png)
+![Baseline and pessimistic cases](sensitivity_plot.png)
 
 The cost source matters more than this test. The original Balsakhi study reports $2.25 per child per year, which gives about $0.80 per 0.1 SD. Kenya is still cheaper, but by about 3 times instead of 11.
 
@@ -47,8 +47,8 @@ The cost source matters more than this test. The original Balsakhi study reports
 ## Files
 
 - `01_cea_analysis.R`: inputs, calculations and charts
-- `outputs/cea_results.csv`, `outputs/cea_sensitivity.csv`: results
-- `outputs/cea_plot.png`, `outputs/sensitivity_plot.png`: charts
+- `cea_results.csv`, `cea_sensitivity.csv`: results
+- `cea_plot.png`, `sensitivity_plot.png`: charts
 
 Run `Rscript 01_cea_analysis.R` from the repository root. It needs the `tidyverse` package and was tested on R 4.3.3.
 
