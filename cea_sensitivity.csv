@@ -1,0 +1,11 @@
+programme,scenario,case,cost_per_0.1sd_adjusted
+Kenya Tracking,J-PAL published ratio,Baseline,0.29
+Kenya Tracking,J-PAL published ratio,Pessimistic,0.44
+Balsakhi (Pratham),J-PAL published ratio,Baseline,3.26
+Balsakhi (Pratham),J-PAL published ratio,Pessimistic,4.89
+"TaRL, government-led",J-PAL general figure ($10),Baseline,6.67
+"TaRL, government-led",J-PAL general figure ($10),Pessimistic,10
+"TaRL, government-led","Andhra Pradesh, no extra hour",Baseline,11.34
+"TaRL, government-led","Andhra Pradesh, no extra hour",Pessimistic,17.01
+"TaRL, government-led","Andhra Pradesh, extra hour",Baseline,23.51
+"TaRL, government-led","Andhra Pradesh, extra hour",Pessimistic,35.26

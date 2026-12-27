@@ -1,0 +1,6 @@
+programme,scenario,country,effect_sd,cost_basis,cost_usd_per_child,cost_per_0.1sd
+Kenya Tracking,J-PAL published ratio,Kenya,0.18,Implied by published ratio,0.52,0.29
+Balsakhi (Pratham),J-PAL published ratio,India,0.28,Implied by published ratio,9.13,3.26
+"TaRL, government-led",J-PAL general figure ($10),India,0.15,Scenario,10,6.67
+"TaRL, government-led","Andhra Pradesh, no extra hour",India,0.15,Scenario,17.01,11.34
+"TaRL, government-led","Andhra Pradesh, extra hour",India,0.15,Scenario,35.26,23.51
